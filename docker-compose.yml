@@ -1,0 +1,9 @@
+services:
+  ukmashop-frontend:
+    build:
+      context: .
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL-http://localhost:80}
+    ports:
+      - "8080:80"
+    restart: unless-stopped
